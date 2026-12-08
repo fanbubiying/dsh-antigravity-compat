@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Antigravity compatibility mode",
+    "description": "Agent preset for reverse-proxied Antigravity CLI upstreams. Such upstreams carry Antigravity's own tool names, preset working directory, file:// links and slash commands into the context; this preset uses only the tools declared here, ignores the preset working directory, avoids file:// links and slash commands, and keeps the answer focused on the task.",
+    "detail": "docs/DETAIL.md"
+  }
+}

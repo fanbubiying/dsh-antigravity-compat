@@ -1,0 +1,49 @@
+{
+  "name": "dsh-antigravity-compat",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DSH agent preset for reverse-proxied Antigravity CLI upstreams: corrects the upstream harness's tool names, preset working directory, file:// links and slash commands. Unofficial; not affiliated with Google.",
+  "license": "MIT",
+  "author": "fanbubiying",
+  "homepage": "https://github.com/fanbubiying/dsh-antigravity-compat#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fanbubiying/dsh-antigravity-compat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fanbubiying/dsh-antigravity-compat/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "agent-preset",
+    "cordis",
+    "antigravity",
+    "compatibility"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": "^0.2.3-alpha.2"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

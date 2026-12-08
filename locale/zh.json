@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Antigravity 兼容模式",
+    "description": "面向反代 Antigravity CLI 的智能体模式。这类上游会把 Antigravity 自己的工具清单、预设工作目录、file:// 链接规范和斜杠命令带进上下文；本模式只使用当前环境声明的工具，忽略预设工作目录，不用 file:// 链接与斜杠命令，让模型专注完成任务。",
+    "detail": "docs/DETAIL.md"
+  }
+}
